@@ -1,0 +1,5 @@
+.ragvenv/
+logs/
+RAG_Medcal_Chatbot.egg-info/
+config/
+.env
